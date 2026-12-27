@@ -1,5 +1,10 @@
 [
   {
+    "id": "ef72252",
+    "text": "fixed lag in webgpu cause it was sending to the gpu 13 times a frame",
+    "time": 1798338675
+  },
+  {
     "id": "c8db74e",
     "text": "experimental WebGPU use ?webgpu=true in the end of the url in the gh website",
     "time": 1798331649

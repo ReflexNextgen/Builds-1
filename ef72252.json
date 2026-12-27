@@ -1,0 +1,5 @@
+{
+  "id": "ef72252",
+  "text": "fixed lag in webgpu cause it was sending to the gpu 13 times a frame",
+  "time": 1798338675
+}
