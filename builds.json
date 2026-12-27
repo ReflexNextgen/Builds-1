@@ -1,5 +1,10 @@
 [
   {
+    "id": "c8db74e",
+    "text": "experimental WebGPU use ?webgpu=true in the end of the url in the gh website",
+    "time": 1798331649
+  },
+  {
     "id": "de57f4e",
     "text": "blocked bagel smp + protocol fix + added craackedsmp as a featured server",
     "time": 1798327485
